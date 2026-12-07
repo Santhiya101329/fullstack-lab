@@ -1,38 +1,36 @@
 # 🎓 Student Management System
 
-\<p align="center">
-&#x20; A simple and interactive web application to manage student records.
-\</p>
+### ✨ Manage Student Records Easily!
+
+A simple, interactive and user-friendly web application developed using **HTML, CSS and JavaScript**.
 
 ---
 
 ## 🌟 About The Project
 
-The **Student Management System** is a web-based application developed using HTML, CSS, and JavaScript.
-
-It provides a simple interface to manage student information efficiently. Users can add, view, search, and delete student records.
+The Student Management System helps users manage student information through a simple web interface.
 
 ## 🚀 Features
 
 - ➕ Add new student details
 - 👀 View student records
-- 🔍 Search students easily
-- 🗑️ Delete student records
-- 🎨 Simple and user-friendly interface
-- 📱 Clean and responsive design
+- 🔍 Search student records
+- 🗑️ Delete student details
+- 🎨 User-friendly interface
+- 📱 Responsive design
 
 ## 🛠️ Technologies Used
 
-| Technology | Purpose                         |
-| ---------- | ------------------------------- |
-| HTML5      | Website Structure               |
-| CSS3       | Styling and Design              |
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website Structure |
+| CSS3 | Styling and Design |
 | JavaScript | Functionality and Interactivity |
 
 ## 📂 Project Structure
 
 ```text
-student-management-system/
+fullstack-lab/
 │
 ├── index.html
 ├── style.css
@@ -48,20 +46,20 @@ student-management-system/
 git clone https://github.com/Santhiya101329/fullstack-lab.git
 ```
 
-2. Open the project folder.
-3. Open `index.html` in your browser.
+2. Open the project folder in VS Code.
+3. Open `index.html` using Live Server.
 4. Start managing student records!
 
 ## 🌐 Live Demo
 
-[**Click Here to View the Website**](https://santhiya101329.github.io/fullstack-lab/)
+[🚀 View Student Management System](https://santhiya101329.github.io/fullstack-lab/)
 
 ## 👩‍💻 Developed By
 
 **Santhiya**
 
-GitHub: [@Santhiya101329](https://github.com/Santhiya101329)
+[GitHub Profile](https://github.com/Santhiya101329)
 
 ---
 
-\<p align="center">   ⭐ If you like this project, consider giving it a star! \</p>
+⭐ If you like this project, give it a star!
