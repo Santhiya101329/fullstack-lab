@@ -1,65 +1,31 @@
-# 🎓 Student Management System
+# Fullstack Lab
 
-### ✨ Manage Student Records Easily!
+A collection of web development projects and practical observations created as part of my learning journey.
 
-A simple, interactive and user-friendly web application developed using **HTML, CSS and JavaScript**.
+## Projects
 
----
+### 1. Student Management System
 
-## 🌟 About The Project
+A simple student management web application developed using HTML, CSS and JavaScript.
 
-The Student Management System helps users manage student information through a simple web interface.
+**Technologies:** HTML, CSS, JavaScript
 
-## 🚀 Features
+**Files:** `index.html`, `style.css`, `script.js`
 
-- ➕ Add new student details
-- 👀 View student records
-- 🔍 Search student records
-- 🗑️ Delete student details
-- 🎨 User-friendly interface
-- 📱 Responsive design
+### 2. Web Development Frameworks – Observation Journal
 
-## 🛠️ Technologies Used
+A practical observation journal documenting the installation, configuration and study of essential web development tools and frameworks.
 
-| Technology | Purpose |
-|---|---|
-| HTML5 | Website Structure |
-| CSS3 | Styling and Design |
-| JavaScript | Functionality and Interactivity |
+**Technologies and Tools:** Node.js, npm, MongoDB, MongoDB Compass, MongoDB Shell, Express.js, React.js, Angular and Git.
 
-## 📂 Project Structure
+**Documentation:** [View Observation Journal](Web-Development-Observation/Observation.md)
 
-```text
-fullstack-lab/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-```
+## Repository Structure
 
-## 💻 How To Run
+- `index.html`, `style.css`, `script.js` – Student Management System
+- `Web-Development-Observation/` – Web Development Observation Journal
+- `README.md` – Main repository documentation
 
-1. Clone this repository:
+## Purpose
 
-```bash
-git clone https://github.com/Santhiya101329/fullstack-lab.git
-```
-
-2. Open the project folder in VS Code.
-3. Open `index.html` using Live Server.
-4. Start managing student records!
-
-## 🌐 Live Demo
-
-[🚀 View Student Management System](https://santhiya101329.github.io/fullstack-lab/)
-
-## 👩‍💻 Developed By
-
-**Santhiya**
-
-[GitHub Profile](https://github.com/Santhiya101329)
-
----
-
-⭐ If you like this project, give it a star!
+This repository contains my practical work and learning activities in web development.
