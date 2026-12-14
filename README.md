@@ -1,31 +1,79 @@
 # Fullstack Lab
 
-A collection of web development projects and practical observations created as part of my learning journey.
+**Building Applications. Exploring Technologies. Documenting Progress.**
 
-## Projects
+A technical repository featuring web development projects, framework exploration, practical implementations, and structured technical documentation.
 
-### 1. Student Management System
+---
 
-A simple student management web application developed using HTML, CSS and JavaScript.
+## 📌 Project Portfolio
 
-**Technologies:** HTML, CSS, JavaScript
+### 01 | Student Management System
 
-**Files:** `index.html`, `style.css`, `script.js`
+A web-based application focused on organizing and managing student information through a structured and user-friendly interface.
 
-### 2. Web Development Frameworks – Observation Journal
+**Tech Stack:** `HTML5` · `CSS3` · `JavaScript`
 
-A practical observation journal documenting the installation, configuration and study of essential web development tools and frameworks.
+---
 
-**Technologies and Tools:** Node.js, npm, MongoDB, MongoDB Compass, MongoDB Shell, Express.js, React.js, Angular and Git.
+### 02 | Web Development Frameworks
 
-**Documentation:** [View Observation Journal](Web-Development-Observation/Observation.md)
+A comprehensive technical observation covering the installation, configuration, architecture, core concepts, and practical verification of modern web development technologies.
 
-## Repository Structure
+**Technologies Explored:**
+- `Node.js` & `npm`
+- `MongoDB` · `MongoDB Compass` · `MongoDB Shell`
+- `Express.js`
+- `React.js`
+- `Angular`
+- `Git`
 
-- `index.html`, `style.css`, `script.js` – Student Management System
-- `Web-Development-Observation/` – Web Development Observation Journal
-- `README.md` – Main repository documentation
+**📄 Technical Documentation:** [View Observation Journal](Web-Development-Observation/Observation.md)
 
-## Purpose
+---
 
-This repository contains my practical work and learning activities in web development.
+## 🛠️ Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Frontend | HTML, CSS, JavaScript, React, Angular |
+| Backend | Node.js, Express.js |
+| Database | MongoDB |
+| Development Tools | npm, Git, MongoDB Compass, mongosh |
+
+---
+
+## 📂 Repository Structure
+
+```text
+Fullstack-Lab/
+│
+├── Student-Management-System/
+│
+├── Web-Development-Observation/
+│   └── Observation.md
+│
+└── README.md
+```
+
+---
+
+## 🎯 Repository Objectives
+
+- Develop practical web applications.
+- Explore modern frontend and backend technologies.
+- Understand framework architectures and workflows.
+- Maintain structured technical documentation.
+- Strengthen software development fundamentals.
+
+---
+
+## 👩‍💻 Development Focus
+
+`Web Development` · `Application Development` · `Framework Exploration` · `Technical Documentation`
+
+---
+
+<p align="center">
+  <b>Building Skills Through Practical Implementation.</b>
+</p>
