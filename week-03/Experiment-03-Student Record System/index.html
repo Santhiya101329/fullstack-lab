@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Record Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <header class="main-header">
+        <div class="header-top">
+            <div>
+                <p class="eyebrow">STUDENT MANAGEMENT SYSTEM</p>
+                <h1>Student Record Explorer</h1>
+                <p class="header-description">
+                    Manage student academic records efficiently through
+                    a simple and interactive web application.
+                </p>
+            </div>
+        </div>
+
+        <div class="header-details">
+
+            <div class="header-info">
+                <h3>KEY FEATURES</h3>
+                <p>
+                    Add Records · Search Students · Delete Records ·
+                    Performance Statistics · JSON Import & Export
+                </p>
+            </div>
+
+            <div class="header-info">
+                <h3>TECHNOLOGIES USED</h3>
+                <div class="tech-tags">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>Arrays</span>
+                    <span>Objects</span>
+                    <span>JSON</span>
+                    <span>Browser File API</span>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- STATISTICS -->
+    <section class="stats">
+
+        <div class="stat-card">
+            <h3>RECORD COUNT</h3>
+            <p id="totalStudents">5</p>
+            <small>Showing all records</small>
+        </div>
+
+        <div class="stat-card">
+            <h3>AVERAGE MARK</h3>
+            <p id="averageMark">72.6</p>
+            <small>Calculated via reduce()</small>
+        </div>
+
+        <div class="stat-card">
+            <h3>HIGHEST MARK</h3>
+            <p id="highestMark">92</p>
+            <small id="topScorer">Top scorer: Asha</small>
+        </div>
+
+        <div class="stat-card">
+            <h3>TOP GRADE</h3>
+            <p id="topGrade">A+</p>
+            <small>Via getGrade(mark)</small>
+        </div>
+
+    </section>
+
+    <!-- ADD STUDENT -->
+    <section class="card">
+
+        <div class="card-heading">
+            <h2>Add Student Record</h2>
+            <span class="hint">
+                Creates a JS object { id, name, subject, mark } and appends via push()
+            </span>
+        </div>
+
+        <form id="studentForm">
+
+            <div class="form-group">
+                <label for="studentName">Student Name</label>
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="e.g., Meera Nair"
+                    required
+                    maxlength="80"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="studentSubject">Subject</label>
+                <input
+                    type="text"
+                    id="studentSubject"
+                    placeholder="e.g., Physics"
+                    required
+                    maxlength="80"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="studentMark">Mark (0–100)</label>
+                <input
+                    type="number"
+                    id="studentMark"
+                    placeholder="88"
+                    min="0"
+                    max="100"
+                    step="1"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="primary-button">
+                Add Record
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- STUDENT RECORDS -->
+    <section class="card">
+
+        <div class="card-heading">
+            <h2>Student Records</h2>
+            <span class="hint">
+                Filter using trim(), toLowerCase() &amp; includes()
+            </span>
+        </div>
+
+        <div class="toolbar">
+
+            <input
+                type="text"
+                id="searchInput"
+                class="search-box"
+                placeholder="Search by student name or subject..."
+                aria-label="Search student records"
+            >
+
+            <button type="button" id="exportBtn" class="secondary-button">
+                Export JSON
+            </button>
+
+            <label for="importFile" class="import-button secondary-button">
+                Import JSON
+            </label>
+
+            <input
+                type="file"
+                id="importFile"
+                accept=".json,application/json"
+                hidden
+            >
+
+            <button type="button" id="resetBtn" class="reset-button">
+                Reset Sample Data
+            </button>
+
+        </div>
+
+        <div class="table-wrapper">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>STUDENT NAME</th>
+                        <th>SUBJECT</th>
+                        <th>MARK</th>
+                        <th>GRADE</th>
+                        <th>ACTION</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentTableBody"></tbody>
+            </table>
+
+            <p id="emptyMessage" class="empty-message">
+                No student records found.
+            </p>
+
+        </div>
+
+        <p id="message" role="status" aria-live="polite"></p>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
