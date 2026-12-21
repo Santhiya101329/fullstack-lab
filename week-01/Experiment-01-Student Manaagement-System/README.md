@@ -1,36 +1,40 @@
 # 🎓 Student Management System
 
-<p align="center">
-  <strong>A Simple and Interactive Student Record Management Application</strong>
-  <br>
-  Built using HTML, CSS and JavaScript.
-</p>
+\<p align="center">
+&#x20; \<strong>A Simple and Interactive Student Record Management Application\</strong>
+&#x20; \<br>
+&#x20; Developed using HTML, CSS and JavaScript.
+\</p>
 
 ---
 
-## 📌 Project Overview
+## 📌 1. Project Overview
 
-The Student Management System is a browser-based application developed to manage basic student records. It allows users to add student details, search for records and delete existing entries through an interactive interface.
+The Student Management System is a browser-based application developed to manage student information through a simple and user-friendly interface. It allows users to register, search and delete student records efficiently.
 
-## ✨ Features
+## 🖥️ 2. Application Preview
+
+\<p align="center">   \<img src="./student-management-preview\.png" alt="Student Management System Preview" width="850"> \</p>
+
+## ✨ 3. Key Features
 
 - ➕ **Add Student:** Register students with their name, register number and department.
-- 🔍 **Search Student:** Find student records using their name or register number.
-- 🗑️ **Delete Student:** Remove student records when required.
+- 🔍 **Search Student:** Find records using student name or register number.
+- 🗑️ **Delete Student:** Remove existing student records.
 - 🚫 **Duplicate Validation:** Prevent duplicate register numbers.
-- ⚠️ **Input Validation:** Ensure all required fields are filled.
-- 💾 **Data Persistence:** Store student records using browser Local Storage.
+- ⚠️ **Input Validation:** Ensure all required fields are completed.
+- 💾 **Local Storage:** Save student records in the browser.
 
-## 🛠️ Technologies Used
+## 🛠️ 4. Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| 🌐 HTML5 | Structure of the application |
-| 🎨 CSS3 | Styling and layout |
-| ⚡ JavaScript | Application functionality |
-| 💾 Local Storage | Saving student records |
+| Technology            | Purpose                   |
+| :-------------------- | :------------------------ |
+| HTML5                 | Application structure     |
+| CSS3                  | Styling and layout        |
+| JavaScript            | Application functionality |
+| Browser Local Storage | Data persistence          |
 
-## 📂 Project Structure
+## 📂 5. Project Structure
 
 ```text
 Student-Management-System/
@@ -38,46 +42,36 @@ Student-Management-System/
 ├── index.html
 ├── style.css
 ├── script.js
+├── student-management-preview.png
 └── README.md
 ```
 
-## ⚙️ How to Run
+## ⚙️ 6. How to Run
 
-1. Download or clone the project repository.
+1. Clone or download the repository.
 2. Open the project folder in Visual Studio Code.
 3. Open `index.html` in a web browser.
-4. Enter student details in the registration form.
-5. Use the search field to find student records.
-6. Use the Delete button to remove a record.
+4. Enter student details and click **Add Student**.
+5. Search or delete records using the available options.
 
-## 🖥️ Application Screenshots
+## 🎯 7. Key Concepts Learned
 
-Explore the user interface and key features of the Student Management System.
-
-   <img width="1605" height="973" alt="image" src="https://github.com/user-attachments/assets/0c33c1da-2eb4-4f3a-a29e-32fc234da8a8" />
-
-
-   In this website we can add,search and delete the student informations.
-
-
-## 💡 Key Concepts Learned
-
-- HTML forms and input elements.
+- HTML structure and form elements.
 - CSS styling and layout properties.
 - JavaScript functions and event handling.
 - Arrays and objects.
-- Array methods such as `push()`, `filter()` and `some()`.
 - DOM manipulation.
-- Browser Local Storage and JSON.
+- Array methods: `push()`, `filter()` and `some()`.
+- JSON and Browser Local Storage.
 
-## ✅ Project Outcome
+## ✅ 8. Project Outcome
 
-Successfully developed a functional Student Management System with student registration, searching, deletion and local data storage.
+Successfully developed a functional Student Management System with student registration, searching, deletion and browser-based data storage.
 
 ---
 
-<p align="center">
-  <strong>🚀 LEARN • BUILD • INNOVATE</strong>
-  <br>
-  <sub>Developed as a Full Stack Development Practical Project</sub>
-</p>
+\<p align="center">
+&#x20; \<strong>✨ LEARN • BUILD • INNOVATE ✨\</strong>
+&#x20; \<br>
+&#x20; \<sub>WEEK 01 | FULL STACK DEVELOPMENT\</sub>
+\</p>
