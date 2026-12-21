@@ -86,7 +86,7 @@ Explore the user interface and key features of the Student Management System.
 
    <img width="1358" height="691" alt="image" src="https://github.com/user-attachments/assets/cde40f9a-5bae-4190-81c6-7748e32246b4" />
    
-   Add a atudent:
+   Add a Student:
    
    <img width="1310" height="270" alt="image" src="https://github.com/user-attachments/assets/27207560-10d4-465c-a2e1-a5dfd8911d16" />
    
