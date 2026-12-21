@@ -50,6 +50,16 @@ Student-Management-System/
 5. Use the search field to find student records.
 6. Use the Delete button to remove a record.
 
+## 🖥️ Application Screenshots
+
+Explore the user interface and key features of the Student Management System.
+
+   <img width="1605" height="973" alt="image" src="https://github.com/user-attachments/assets/0c33c1da-2eb4-4f3a-a29e-32fc234da8a8" />
+
+
+   In this website we can add,search and delete the student informations.
+
+
 ## 💡 Key Concepts Learned
 
 - HTML forms and input elements.
