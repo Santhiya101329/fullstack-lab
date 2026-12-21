@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+&#x20;
 
 # WEB DEVELOPMENT TOOLS & FRAMEWORKS
 
@@ -6,7 +6,7 @@
 
 Exploring essential tools and technologies used in modern full-stack web development.
 
-\</div>
+\
 
 ---
 
