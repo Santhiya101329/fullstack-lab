@@ -1,10 +1,9 @@
 # 🎓 Student Management System
 
-\<p align="center">
-&#x20; \<strong>A Simple and Interactive Student Record Management Application\</strong>
-&#x20; \<br>
+
+&#x20; A Simple and Interactive Student Record Management Application\</strong>
+&#x20;
 &#x20; Developed using HTML, CSS and JavaScript.
-\</p>
 
 ---
 
@@ -12,9 +11,13 @@
 
 The Student Management System is a browser-based application developed to manage student information through a simple and user-friendly interface. It allows users to register, search and delete student records efficiently.
 
-## 🖥️ 2. Application Preview
+## 🖥️ Application Screenshots
 
-\<p align="center">   \<img src="./student-management-preview\.png" alt="Student Management System Preview" width="850"> \</p>
+Explore the user interface and key features of the Student Management System.
+
+<img width="1603" height="963" alt="image" src="https://github.com/user-attachments/assets/d8b28be6-e95e-41e2-a1cb-9034151c450d" />
+
+In this webpage,we can add,search,delete the students information.
 
 ## ✨ 3. Key Features
 
