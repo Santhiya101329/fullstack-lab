@@ -74,7 +74,7 @@ Successfully developed a functional Student Management System with student regis
 ---
 
 
-&#x20; ✨ LEARN • BUILD • INNOVATE ✨\</strong>
+&#x20; ✨ LEARN • BUILD • INNOVATE ✨
 &#x20; 
 &#x20; WEEK 01 | FULL STACK DEVELOPMENT
 
