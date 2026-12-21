@@ -1,7 +1,7 @@
 # 🎓 Student Management System
 
 
-&#x20; A Simple and Interactive Student Record Management Application\</strong>
+&#x20; A Simple and Interactive Student Record Management Application
 &#x20;
 &#x20; Developed using HTML, CSS and JavaScript.
 
@@ -73,8 +73,8 @@ Successfully developed a functional Student Management System with student regis
 
 ---
 
-\<p align="center">
-&#x20; \<strong>✨ LEARN • BUILD • INNOVATE ✨\</strong>
-&#x20; \<br>
-&#x20; \<sub>WEEK 01 | FULL STACK DEVELOPMENT\</sub>
-\</p>
+
+&#x20; ✨ LEARN • BUILD • INNOVATE ✨\</strong>
+&#x20; 
+&#x20; WEEK 01 | FULL STACK DEVELOPMENT
+
