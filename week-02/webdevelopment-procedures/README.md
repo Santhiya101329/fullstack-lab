@@ -57,5 +57,5 @@ Successfully studied the selected web development tools and frameworks, practise
 
 *Building a strong foundation in Full-Stack Web Development.*
 
-\</div>
+
 
