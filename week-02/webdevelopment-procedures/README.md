@@ -6,7 +6,7 @@
 
 Exploring essential tools and technologies used in modern full-stack web development.
 
-\
+
 
 ---
 
@@ -51,7 +51,7 @@ Successfully studied the selected web development tools and frameworks, practise
 
 ---
 
-\<div align="center">
+
 
 **Learn • Build • Explore**
 
