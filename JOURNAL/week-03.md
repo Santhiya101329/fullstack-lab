@@ -98,21 +98,10 @@ A working web application displays student records and supports adding, searchin
 
 *Results obtained in a simulated browser (jsdom).*
 
-## 10. Viva Questions
-
-| Question                        | Answer                                            |
-| ------------------------------- | ------------------------------------------------- |
-| What is a function?             | A reusable block of code that performs a task     |
-| What does `filter()` return?    | A new array of the items that pass a test         |
-| What does `trim()` do?          | Removes spaces from both ends of a string         |
-| What is an object?              | A collection of key-value properties              |
-| What does `JSON.parse()` do?    | Converts JSON text into JavaScript data           |
-| What is a Blob used for here?   | To create the downloadable JSON file              |
-
-## 11. Extension Activities
+## 10. Extension Activities
 
 Add editing, sorting, subject-wise averages, CSV export or browser `localStorage`.
 
-## 12. Conclusion
+## 11. Conclusion
 
 The experiment demonstrates the practical use of JavaScript functions, arrays, strings and objects in a browser-based application, together with JSON file import and export. GitHub Pages makes the project accessible online without a backend server.
